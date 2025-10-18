@@ -1,0 +1,223 @@
+.wc-mix-and-match-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+.wc-mix-and-match-container h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.wc-mix-and-match-container h3 span {
+  color: #739E1D;
+}
+.wc-mix-and-match-container .wc-box-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+.wc-mix-and-match-container .wc-box-status h3 {
+  margin: 0;
+  font-size: 20px;
+}
+.wc-mix-and-match-container .wc-box-status h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #739E1D;
+}
+.wc-mix-and-match-container .wc-box-status h4 span {
+  color: #333;
+  font-weight: 600;
+  margin-left: 5px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product img {
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  min-height: 36px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .price {
+  font-size: 13px !important;
+  color: #555;
+  margin-bottom: 10px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .wc-action-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .add-to-box {
+  width: 100%;
+  background-color: #000 !important;
+  color: #fff !important;
+  border: none;
+  padding: 10px 0;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .add-to-box:hover {
+  background-color: #739E1D !important;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .add-to-box.added {
+  background-color: #739E1D !important;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-display {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-plus,
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-minus {
+  background-color: #f4f4f4;
+  border: none;
+  padding: 4px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-plus:hover:not(:disabled),
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-minus:hover:not(:disabled) {
+  background-color: #739E1D;
+  color: #fff;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-plus:disabled,
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-minus:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.wc-mix-and-match-container .wc-mix-products-grid .wc-mix-product .quantity-control .qty-input {
+  display: none;
+}
+.wc-mix-and-match-container .wc-submit-box-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 350px;
+  margin: 40px auto 0;
+  background-color: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 16px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.wc-mix-and-match-container .wc-submit-box-btn:hover:not(:disabled):not(.loading) {
+  background-color: #739E1D;
+}
+.wc-mix-and-match-container .wc-submit-box-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.wc-mix-and-match-container .wc-submit-box-btn.loading {
+  pointer-events: none;
+  background-color: #739E1D;
+}
+.wc-mix-and-match-container .wc-submit-box-btn.loading .btn-text {
+  opacity: 0;
+}
+.wc-mix-and-match-container .wc-submit-box-btn.loading .btn-loader {
+  display: inline-block;
+}
+.wc-mix-and-match-container .wc-submit-box-btn.success {
+  background-color: #4BB543 !important;
+}
+.wc-mix-and-match-container .wc-submit-box-btn .btn-loader {
+  display: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.wc-mix-and-match-container .wc-submit-message {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.wc-mix-and-match-container .wc-submit-message.success {
+  color: #4BB543;
+}
+.wc-mix-and-match-container .wc-submit-message.error {
+  color: #d9534f;
+}
+@media (max-width: 768px) {
+  .wc-mix-and-match-container .wc-box-status {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  .wc-mix-and-match-container .wc-mix-products-grid {
+    gap: 20px;
+  }
+}/*# sourceMappingURL=products.css.map */
